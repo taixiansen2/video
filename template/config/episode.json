@@ -1,0 +1,20 @@
+{
+  "script_path": "scripts/script.md",
+  "brand_logo": "assets/brand/brand-logo-transparent.png",
+  "chapters": [
+    {
+      "id": "chapter_01_hook",
+      "title": "章节标题",
+      "subtitle": "副标题 / 关键词",
+      "template": "hook",
+      "duration": 8.0
+    },
+    {
+      "id": "chapter_02_roles",
+      "title": "章节标题",
+      "subtitle": "副标题 / 关键词",
+      "template": "roles",
+      "duration": 12.0
+    }
+  ]
+}

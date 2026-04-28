@@ -1,0 +1,14 @@
+node_modules/
+temp/
+assets/hero/
+assets/hero_processed/
+assets/pexels/
+exports/final/
+exports/remotion-*.mp4
+*.mp4
+*.mov
+*.MOV
+.DS_Store
+__pycache__/
+*.pyc
+.env

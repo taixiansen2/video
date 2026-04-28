@@ -1,0 +1,29 @@
+{
+  "brand": {
+    "light_blue": "#2A6CFF",
+    "bright_blue": "#1E56FF",
+    "deep_blue": "#0A2269",
+    "soft_blue": "#5E9DFF",
+    "bg_white": "#F8FBFF",
+    "bg_tint": "#EAF3FF",
+    "line": "#BFD6FF",
+    "text": "#0B1D4A",
+    "text_muted": "#5D7299"
+  },
+  "fonts": {
+    "regular": "C:\\Windows\\Fonts\\msyh.ttc",
+    "bold": "C:\\Windows\\Fonts\\msyhbd.ttc",
+    "latin_regular": "C:\\Windows\\Fonts\\segoeui.ttf",
+    "latin_bold": "C:\\Windows\\Fonts\\segoeuib.ttf"
+  },
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 24
+  },
+  "animation": {
+    "glow_alpha": 84,
+    "panel_radius": 34,
+    "accent_radius": 24
+  }
+}
